@@ -1,5 +1,3 @@
-# Inteligencia-Artificial
-
 # 🤖 Proyecto de Inteligencia Artificial – Sistema Difuso (Fuzzy Logic)
  
 El objetivo fue implementar un **sistema de inferencia difuso** para la evaluación de riesgo crediticio en clientes, aplicando reglas lingüísticas y conjuntos difusos.
